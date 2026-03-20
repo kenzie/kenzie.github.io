@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["39TR64LSTM.com.route19.DishwasherDuty"],
+        "components": [
+          {
+            "/": "/Dishwasher-Duty/join/*",
+            "comment": "Household invite links"
+          }
+        ]
+      }
+    ]
+  }
+}
