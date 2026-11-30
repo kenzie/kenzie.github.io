@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; --accent: #e0407a; }
+body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.8rem; margin-bottom: .2rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+a { color: var(--accent); }
+.muted { opacity: .7; font-size: .9rem; }
+nav { margin-bottom: 2rem; } nav a { margin-right: 1rem; }
